@@ -1,12 +1,3 @@
-## GitHub Projects
-* 모든 기능 구현 및 수정에는 이슈를 먼저 만든 후 수행합니다.
-* 칸반보드에서 각 이슈들을 진행상황에 맞게 구분하여 관리합니다.
-  * Ready
-  * In Progress
-  * In Review
-  * Done
-> 꼭 이슈와 칸반보드를 연동합시다!
-
 ## Issue 컨벤션
 * 기능과 관련된 Issue인 경우
   * **Projects**에서 Issue를 생성합니다. (Projects의 Assigness에도 본인을 태그해주세요.)
